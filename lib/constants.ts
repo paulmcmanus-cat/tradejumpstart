@@ -1,0 +1,161 @@
+import type { CTEC, GamesEvent } from './types'
+
+// CTEC network — 10 colleges across England, phased Q2–Q4 2026
+export const CTECS: CTEC[] = [
+  {
+    id: 'leeds-college-of-building',
+    name: 'Leeds College of Building',
+    shortName: 'Leeds',
+    region: 'yorkshire',
+    city: 'Leeds',
+    phase: 'Q2-2026',
+    isLive: true,
+    hasGamesEvent: true,
+    gamesEventDate: '2026-06-29',
+  },
+  {
+    id: 'wigan-leigh-college',
+    name: 'Wigan & Leigh College',
+    shortName: 'Wigan & Leigh',
+    region: 'north-west',
+    city: 'Wigan',
+    phase: 'Q3-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'derby-college',
+    name: 'Derby College',
+    shortName: 'Derby',
+    region: 'east-midlands',
+    city: 'Derby',
+    phase: 'Q3-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'dudley-college',
+    name: 'Dudley College of Technology',
+    shortName: 'Dudley',
+    region: 'west-midlands',
+    city: 'Dudley',
+    phase: 'Q3-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'exeter-college',
+    name: 'Exeter College',
+    shortName: 'Exeter',
+    region: 'south-west',
+    city: 'Exeter',
+    phase: 'Q3-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'sunderland-college',
+    name: 'Sunderland College',
+    shortName: 'Sunderland',
+    region: 'north-east',
+    city: 'Sunderland',
+    phase: 'Q4-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'north-kent-college',
+    name: 'North Kent College',
+    shortName: 'North Kent',
+    region: 'south-east',
+    city: 'Gravesend',
+    phase: 'Q4-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'new-city-college',
+    name: 'New City College',
+    shortName: 'New City (London)',
+    region: 'london',
+    city: 'London',
+    phase: 'Q4-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'west-suffolk-college',
+    name: 'West Suffolk College',
+    shortName: 'West Suffolk',
+    region: 'east-england',
+    city: 'Bury St Edmunds',
+    phase: 'Q4-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+  {
+    id: 'bedford-college',
+    name: 'Bedford College',
+    shortName: 'Bedford',
+    region: 'east-england',
+    city: 'Bedford',
+    phase: 'Q4-2026',
+    isLive: false,
+    hasGamesEvent: false,
+  },
+]
+
+export const CTECS_BY_PHASE = {
+  'Q2-2026': CTECS.filter((c) => c.phase === 'Q2-2026'),
+  'Q3-2026': CTECS.filter((c) => c.phase === 'Q3-2026'),
+  'Q4-2026': CTECS.filter((c) => c.phase === 'Q4-2026'),
+}
+
+export const GAMES_EVENTS: GamesEvent[] = [
+  {
+    id: 'leeds-jun-2026',
+    ctecId: 'leeds-college-of-building',
+    ctecName: 'Leeds College of Building',
+    city: 'Leeds',
+    date: '2026-06-29',
+    displayDate: 'w/c 29 June 2026',
+    registrationOpen: true,
+  },
+]
+
+export const PROGRAMME_STATS = {
+  ctecCount: 10,
+  governmentInvestment: '£100m',
+  annualLearners: 29000,
+  annualApprenticeStarts: 16840,
+  smeProportion: '99.1%',
+  soleProprietorProportion: '59%',
+  completionRateBelow: '<50%',
+  checkatradeMemberCount: '50k+',
+} as const
+
+export const TRADE_OPTIONS = [
+  { value: 'plumbing', label: 'Plumbing' },
+  { value: 'electrical', label: 'Electrical' },
+  { value: 'carpentry-joinery', label: 'Carpentry & Joinery' },
+  { value: 'bricklaying', label: 'Bricklaying' },
+  { value: 'plastering', label: 'Plastering' },
+  { value: 'painting-decorating', label: 'Painting & Decorating' },
+  { value: 'heating-engineering', label: 'Heating Engineering' },
+  { value: 'roofing', label: 'Roofing' },
+  { value: 'tiling', label: 'Tiling' },
+  { value: 'landscaping', label: 'Landscaping' },
+  { value: 'other', label: 'Other' },
+] as const
+
+export const REGION_OPTIONS = [
+  { value: 'north-east', label: 'North East' },
+  { value: 'north-west', label: 'North West' },
+  { value: 'yorkshire', label: 'Yorkshire & Humber' },
+  { value: 'east-midlands', label: 'East Midlands' },
+  { value: 'west-midlands', label: 'West Midlands' },
+  { value: 'east-england', label: 'East of England' },
+  { value: 'london', label: 'London' },
+  { value: 'south-east', label: 'South East' },
+  { value: 'south-west', label: 'South West' },
+] as const

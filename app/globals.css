@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base resets and global styles */
+@layer base {
+  :root {
+    --font-inter: 'Inter', system-ui, sans-serif;
+  }
+
+  /* Smooth scrolling for anchor links */
+  html {
+    scroll-behavior: smooth;
+    /* Offset for sticky nav */
+    scroll-padding-top: 80px;
+  }
+
+  /* Prevent layout shift from scrollbar */
+  html {
+    overflow-y: scroll;
+  }
+
+  body {
+    @apply bg-white text-brand-navy antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  /* Ensure images don't overflow their containers */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Focus visible for keyboard navigation — critical for accessibility */
+  :focus-visible {
+    outline: 2px solid #FF3B2F;
+    outline-offset: 3px;
+  }
+
+  /* Remove focus ring for mouse users */
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+}
+
+@layer utilities {
+  /* Text gradient — for use on select display headings */
+  .text-gradient-coral {
+    background: linear-gradient(135deg, #FF3B2F 0%, #ff6b62 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Striped background — used in Games section */
+  .bg-stripe {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 20px,
+      rgba(0, 0, 0, 0.04) 20px,
+      rgba(0, 0, 0, 0.04) 40px
+    );
+  }
+
+  /* Section padding — consistent vertical rhythm */
+  .section-py {
+    @apply py-20 lg:py-28;
+  }
+
+  /* Constrained content container */
+  .container-content {
+    @apply max-w-content mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
