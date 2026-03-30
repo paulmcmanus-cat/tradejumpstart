@@ -15,7 +15,8 @@
       "Bash(zsh -l -c 'cd ~/Jumpstart && git log --oneline origin/main')",
       "Bash(zsh -l -c 'cd ~/Jumpstart && git push -u origin main')",
       "Bash(zsh -l -c 'cd ~/Jumpstart && git push --set-upstream origin main')",
-      "mcp__Claude_Preview__preview_start"
+      "mcp__Claude_Preview__preview_start",
+      "Bash(zsh -l -c 'cd ~/Jumpstart && git add . && git commit -m \"\"Add password protection middleware and login page\"\" && git push')"
     ]
   }
 }
