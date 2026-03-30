@@ -10,7 +10,10 @@
       "Bash(brew --version)",
       "Bash(echo $PATH)",
       "Bash(zsh -l -c 'which node && node --version && which npm && npm --version')",
-      "Bash(zsh -l -c 'which node && node --version && which npm && npm --version && which git && git --version')"
+      "Bash(zsh -l -c 'which node && node --version && which npm && npm --version && which git && git --version')",
+      "Bash(zsh -l -c 'cd ~/Jumpstart && git status && echo \"\"---\"\" && git log --oneline && echo \"\"---\"\" && git remote -v')",
+      "Bash(zsh -l -c 'cd ~/Jumpstart && git log --oneline origin/main')",
+      "Bash(zsh -l -c 'cd ~/Jumpstart && git push -u origin main')"
     ]
   }
 }
